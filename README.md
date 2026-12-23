@@ -4,6 +4,8 @@ A lightweight, native **C++20** Linux screenshot, annotation, blur/redaction, an
 
 Defaults to the **Cairo GSK renderer** (~94 MiB RSS / ~59 MiB PSS idle) to avoid heavy GPU/Vulkan driver overhead while still respecting any explicit `GSK_RENDERER` environment override.
 
+![Snip & Sketch for Linux Preview](assets/preview.png)
+
 ## Features
 
 - **Cross-distro Linux capture backends** (auto-detected at runtime):
