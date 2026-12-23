@@ -1,4 +1,4 @@
-# Snip & Sketch for Linux
+# Snip & Sketch for Linux Inspired By Windows Snipping Tool
 
 A lightweight, native **C++20** Linux screenshot, annotation, blur/redaction, and OCR tool inspired by Windows Snip & Sketch — built with **GTK4, Libadwaita, Cairo, PangoCairo, librsvg, and libpng**.
 
