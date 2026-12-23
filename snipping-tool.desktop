@@ -1,0 +1,23 @@
+[Desktop Entry]
+Type=Application
+Name=Snip & Sketch
+GenericName=Screenshot Tool
+Comment=Lightweight Linux screenshot, annotation, redaction, and OCR tool
+Exec=snipping-tool %F
+Icon=snipping-tool
+Terminal=false
+Categories=Utility;Graphics;
+MimeType=image/png;image/jpeg;image/bmp;image/gif;image/tiff;image/webp;
+Actions=NewSnip;Delay3;Delay10;
+
+[Desktop Action NewSnip]
+Name=Take a new snip
+Exec=snipping-tool --snip
+
+[Desktop Action Delay3]
+Name=Take a new snip in 3 seconds
+Exec=snipping-tool --delay 3
+
+[Desktop Action Delay10]
+Name=Take a new snip in 10 seconds
+Exec=snipping-tool --delay 10
